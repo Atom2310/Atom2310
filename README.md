@@ -3,166 +3,175 @@
 ### `C++` · `Python` · `Cybersecurity`
 
 ```text
-       █████╗ ████████╗ ██████╗ ███╗   ███╗
-      ██╔══██╗╚══██╔══╝██╔═══██╗████╗ ████║
-      ███████║   ██║   ██║   ██║██╔████╔██║
-      ██╔══██║   ██║   ██║   ██║██║╚██╔╝██║
-      ██║  ██║   ██║   ╚██████╔╝██║ ╚═╝ ██║
-      ╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝
+ █████╗ ████████╗ ██████╗ ███╗   ███╗
+██╔══██╗╚══██╔══╝██╔═══██╗████╗ ████║
+███████║   ██║   ██║   ██║██╔████╔██║
+██╔══██║   ██║   ██║   ██║██║╚██╔╝██║
+██║  ██║   ██║   ╚██████╔╝██║ ╚═╝ ██║
+╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝
 ```
+
+> Build software. Understand systems. Break assumptions.
 
 ---
 
-## `> whoami`
+## `01 / whoami`
 
-```text
-Name        : Roman
-Focus       : Software Development + Cybersecurity
-Languages   : C++ / C# / Python
-Environment : Windows / Linux
-Interests   : Web Security / API Security / Algorithms
+```yaml
+Name: Roman
+Education: Information Technology
+Focus: Software Development & Cybersecurity
+Languages: C++ / Python / C#
+Environment: Windows / Linux
+Interests: Algorithms / Web Security / API Security
 ```
 
-I'm a student learning software development and cybersecurity.
+IT student focused on **Software Development and Cybersecurity**.
 
-Currently focused on improving my **C++**, building practical projects, solving algorithmic problems and learning **web application and API security**.
+I enjoy building practical applications, understanding how systems work internally, solving algorithmic problems and exploring security vulnerabilities in authorized lab environments.
+
+My goal is to combine strong software engineering fundamentals with practical cybersecurity knowledge.
 
 ---
 
-## `> skills`
+## `02 / Tech Stack`
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+### Languages
+
+![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00AEEF)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00AEEF)
+![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=00AEEF)
 ![HTML](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00AEEF)
 ![CSS](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00AEEF)
+
+### Development & Tools
+
+![Qt](https://img.shields.io/badge/Qt-0D1117?style=for-the-badge&logo=qt&logoColor=00AEEF)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00AEEF)
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00AEEF)
 ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00AEEF)
-
----
-
-## `> cybersecurity`
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=00AEEF)
 
 ```text
-[ WEB SECURITY ]
-
-HTTP
-Web Requests
-Web Fuzzing
-SQL Injection
-Command Injection
-File Inclusion
-Server-Side Attacks
-Cross-Site Scripting (XSS)
-IDOR
-Burp Suite
-JavaScript Analysis
-Web Application Testing
-
-[ API SECURITY ]
-
-REST API
-GraphQL
-API Authentication
-Authorization Issues
-Broken Object Level Authorization (BOLA)
-Mass Assignment
-Information Disclosure
-API Testing
-API Attack Surface
-
-[ SYSTEMS & NETWORKING ]
-
-Linux Fundamentals
-Networking
-Traffic Analysis
-Information Gathering
-```
-
-Currently learning **Web & API Penetration Testing** through Hack The Box Academy and practical exercises.
-
-Interested in understanding how web applications and APIs work, identifying vulnerabilities and learning how to secure them.
-
----
-
-## `> coding`
-
-```cpp
-#include <iostream>
-
-int main()
-{
-    while (true)
-    {
-        learn();
-        code();
-        debug();
-        improve();
-    }
-}
+C++ Development
+Object-Oriented Programming
+REST API Integration
+HTTP & JSON Processing
+Qt Widgets
+libcurl
+Python Automation
 ```
 
 ---
 
-## `> projects`
+## `03 / Cybersecurity`
 
-### `01` — C++ Task Manager
+Currently developing practical cybersecurity skills through **Hack The Box Academy** and authorized lab environments.
 
-A task management application built with C++.
+### Web Application Security
 
-**Features**
+- HTTP & Web Requests
+- Web Fuzzing
+- SQL Injection
+- Command Injection
+- File Inclusion
+- Server-Side Attacks
+- Cross-Site Scripting (XSS)
+- IDOR
+- JavaScript Analysis
+- Burp Suite
 
-- Add tasks
-- List tasks
-- Delete tasks
-- Export tasks
-- GUI development with Qt
+### API Security
+
+- REST API
+- GraphQL
+- Authentication & Authorization
+- Broken Object Level Authorization (BOLA)
+- Mass Assignment
+- Information Disclosure
+- API Attack Surface Analysis
+
+### Systems & Application Security
+
+- Linux Fundamentals
+- Networking Fundamentals
+- Traffic Analysis
+- Information Gathering
+- Thick Client Application Analysis
+- Reverse Engineering Fundamentals
+
+```text
+Understand → Analyze → Test → Document → Secure
+```
 
 ---
 
-### `02` — Python Telegram Bot
+## `04 / Projects`
 
-A Telegram bot built with Python for selling products through Telegram.
+### 01 — C++ Gold Tracker
 
-**Features**
+`C++` · `libcurl` · `REST API` · `JSON`
+
+Application for retrieving gold market prices through an external API.
+
+- HTTP communication
+- API integration
+- JSON parsing
+- Connection and HTTP status checks
+- Error handling
+- Gold price tracking
+
+### 02 — C++ Task Manager
+
+`C++` · `Qt Widgets` · `GUI`
+
+Desktop application for managing everyday tasks.
+
+- Task creation and deletion
+- Task completion tracking
+- Data export
+- Graphical user interface
+
+### 03 — Downloads Manager
+
+`Python` · `Automation` · `File System`
+
+Utility that automatically monitors and organizes downloaded files.
+
+- Automatic file detection
+- File categorization
+- Directory management
+
+### 04 — Telegram Bot
+
+`Python` · `Telegram API`
+
+Telegram-based product catalog and order management application.
 
 - Product catalog
 - Information sections
 - Order management
-- Admin functionality
+- Administrative functionality
 
 ---
 
-### `03` — Downloads Manager
+## `05 / Algorithms & Data Structures`
 
-A Python utility that monitors the Downloads folder and automatically organizes files.
+Practicing algorithmic problem solving on **LeetCode** using C++.
 
-**Features**
+```text
+DATA STRUCTURES              ALGORITHMS
+──────────────────           ──────────────────
+Arrays & Strings             Two Pointers
+Hash Maps & Sets             Sliding Window
+Linked Lists                 Binary Search
+Stacks & Queues              Recursion
+Binary Trees                 BFS / DFS
+Graphs                       Backtracking
+Trie                         Graph Traversal
+```
 
-- Automatic file detection
-- File organization
-- Folder management
-
----
-
-### `04` — C++ Gold Tracker
-
-A C++ application that retrieves gold prices from an external API using **libcurl**.
-
-**Features**
-
-- HTTP requests
-- API integration
-- JSON response handling
-- Connection and HTTP status checks
-- Gold price tracking
-
----
-
-## `> problem solving`
-
-I use algorithmic problems to improve my programming fundamentals and problem-solving skills.
+Focused on improving algorithmic efficiency, complexity analysis and implementation skills.
 
 ```text
 Data Structures
@@ -171,41 +180,58 @@ Algorithms
        ↓
 Problem Solving
        ↓
-Better Code
+Better Software
 ```
-
-Currently practicing **C++** and solving LeetCode problems, with a focus on data structures, binary trees and algorithms.
 
 ---
 
-## `> current mission`
+## `06 / Current Mission`
 
 ```text
-┌────────────────────────────────────────────┐
-│                                            │
-│   [✓] Learn C++                            │
-│   [✓] Learn Python                         │
-│   [✓] Start LeetCode                       │
-│   [✓] Start Cybersecurity                  │
-│   [✓] Learn HTTP & Burp Suite              │
-│                                            │
-│   [ ] Build larger C++ projects            │
-│   [ ] Improve algorithms & data structures │
-│   [ ] Deepen API Security knowledge        │
-│   [ ] Improve Web Penetration Testing      │
-│   [ ] Explore GraphQL Security             │
-│   [ ] Contribute to Open Source             │
-│                                            │
-└────────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│ DEVELOPMENT                              │
+│                                          │
+│ [>] C++ Development                      │
+│ [>] Larger Software Projects             │
+│ [>] Algorithms & Data Structures         │
+│ [>] Software Architecture                │
+│                                          │
+│ CYBERSECURITY                            │
+│                                          │
+│ [>] Web Application Security             │
+│ [>] REST & GraphQL Security              │
+│ [>] Application Security                 │
+│ [>] Reverse Engineering Fundamentals    │
+│                                          │
+│ FUTURE                                   │
+│                                          │
+│ [ ] Security Engineering                 │
+│ [ ] Open Source Contributions            │
+│ [ ] Professional Certifications          │
+└──────────────────────────────────────────┘
+```
+
+---
+
+## `07 / Philosophy`
+
+```cpp
+while (curious)
+{
+    learn();
+    build();
+    analyze();
+    improve();
+}
 ```
 
 ---
 
 <div align="center">
 
-### `ATOM`
+### `A T O M`
 
-**Software · Security · Curiosity**
+**SOFTWARE · SECURITY · CURIOSITY**
 
 `01000001 01010100 01001111 01001101`
 
